@@ -1366,3 +1366,329 @@ section {
         color: black;
     }
 }
+
+/* ============================================
+   RETRO GAME ELEMENTS - PAC-MAN & SPACE INVADERS
+   ============================================ */
+
+/* Pac-Man Animation in Hero */
+.hero::after {
+    content: '';
+    position: absolute;
+    bottom: 10%;
+    left: -50px;
+    width: 30px;
+    height: 30px;
+    background: var(--color-amber);
+    border-radius: 50%;
+    clip-path: polygon(100% 50%, 0 0, 0 100%);
+    animation: pacmanMove 15s linear infinite, pacmanChomp 0.5s steps(2) infinite;
+    z-index: 1;
+}
+
+@keyframes pacmanMove {
+    0% { left: -50px; }
+    100% { left: calc(100% + 50px); }
+}
+
+@keyframes pacmanChomp {
+    0% { clip-path: polygon(100% 50%, 0 0, 0 100%); }
+    50% { clip-path: polygon(100% 50%, 0 20%, 0 80%); }
+}
+
+/* Pac-Man Dots */
+.hero::before {
+    content: '';
+    position: absolute;
+    bottom: calc(10% + 12px);
+    left: 0;
+    width: 100%;
+    height: 6px;
+    background-image: repeating-linear-gradient(
+        90deg,
+        var(--color-amber) 0px,
+        var(--color-amber) 6px,
+        transparent 6px,
+        transparent 30px
+    );
+    opacity: 0.3;
+    animation: dotsDisappear 15s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes dotsDisappear {
+    0% { opacity: 0.3; }
+    100% { opacity: 0; }
+}
+
+/* Space Invader Pattern in Contact Section */
+.contact::after {
+    content: '';
+    position: absolute;
+    top: var(--space-8);
+    right: var(--space-8);
+    width: 40px;
+    height: 32px;
+    background-image:
+        radial-gradient(circle, var(--color-green) 2px, transparent 2px);
+    background-size: 8px 8px;
+    background-position: 0 0, 16px 0, 8px 8px, 24px 8px, 0 16px, 16px 16px, 8px 24px, 24px 24px;
+    opacity: 0.2;
+    animation: invaderFloat 3s ease-in-out infinite;
+}
+
+@keyframes invaderFloat {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+}
+
+/* Retro Pixel Grid Pattern */
+.story::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100px;
+    height: 100px;
+    background-image:
+        linear-gradient(var(--color-amber) 1px, transparent 1px),
+        linear-gradient(90deg, var(--color-amber) 1px, transparent 1px);
+    background-size: 10px 10px;
+    opacity: 0.05;
+    pointer-events: none;
+}
+
+/* Tetris Block Decoration */
+.skills::after {
+    content: '';
+    position: absolute;
+    bottom: var(--space-8);
+    left: var(--space-8);
+    width: 60px;
+    height: 60px;
+    background:
+        linear-gradient(var(--color-green) 20px, transparent 20px) 0 0,
+        linear-gradient(var(--color-green) 20px, transparent 20px) 20px 0,
+        linear-gradient(var(--color-green) 20px, transparent 20px) 20px 20px;
+    background-size: 20px 40px, 20px 40px, 20px 20px;
+    background-repeat: no-repeat;
+    opacity: 0.15;
+    animation: tetrisFall 4s ease-in-out infinite;
+}
+
+@keyframes tetrisFall {
+    0% { transform: translateY(-20px) rotate(0deg); }
+    50% { transform: translateY(0px) rotate(180deg); }
+    100% { transform: translateY(-20px) rotate(360deg); }
+}
+
+/* Snake Game Trail Effect on Hover */
+.project-card::after {
+    content: '';
+    position: absolute;
+    top: -3px;
+    right: -3px;
+    width: 0;
+    height: 3px;
+    background: var(--color-green);
+    transition: width 0.3s ease;
+}
+
+.project-card:hover::after {
+    width: 100%;
+}
+
+/* Pong Paddle Animation */
+.footer::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: var(--space-4);
+    width: 4px;
+    height: 40px;
+    background: var(--color-amber);
+    transform: translateY(-50%);
+    animation: pongPaddle 2s ease-in-out infinite;
+}
+
+@keyframes pongPaddle {
+    0%, 100% { transform: translateY(-60%); }
+    50% { transform: translateY(-40%); }
+}
+
+/* Retro Score Counter Style */
+.stat::after {
+    content: '█';
+    position: absolute;
+    top: var(--space-2);
+    right: var(--space-2);
+    font-size: 0.5rem;
+    color: var(--color-green);
+    animation: blink 1s infinite;
+}
+
+/* 8-bit Star Pattern */
+.recognition-item::after {
+    content: '✦';
+    position: absolute;
+    bottom: var(--space-3);
+    left: var(--space-3);
+    font-size: 0.75rem;
+    color: var(--color-amber);
+    opacity: 0.3;
+    animation: twinkle 2s ease-in-out infinite;
+}
+
+@keyframes twinkle {
+    0%, 100% { opacity: 0.3; transform: scale(1); }
+    50% { opacity: 0.8; transform: scale(1.2); }
+}
+
+/* Pixel Heart for Why Me Section */
+.why-item::before {
+    content: '♥';
+    position: absolute;
+    top: var(--space-3);
+    right: var(--space-3);
+    font-size: 1rem;
+    color: var(--color-red);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.why-item:hover::before {
+    opacity: 0.6;
+    animation: heartbeat 1s ease-in-out infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+/* Retro Loading Bar */
+.contact-cta::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 3px;
+    width: 0;
+    background: linear-gradient(90deg, var(--color-green) 0%, var(--color-amber) 50%, var(--color-cyan) 100%);
+    animation: loadingBar 3s ease-in-out infinite;
+}
+
+@keyframes loadingBar {
+    0%, 100% { width: 0%; }
+    50% { width: 100%; }
+}
+
+/* Missile Command Trail */
+.tech-tag::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 0;
+    height: 1px;
+    background: var(--color-amber);
+    transition: width 0.3s ease;
+}
+
+.tech-tag:hover::before {
+    width: 100%;
+}
+
+/* Retro Sparkle Effect */
+@keyframes sparkle {
+    0%, 100% {
+        box-shadow:
+            0 0 5px var(--color-amber),
+            0 0 10px var(--color-amber);
+    }
+    50% {
+        box-shadow:
+            0 0 10px var(--color-amber-bright),
+            0 0 20px var(--color-amber-bright),
+            0 0 30px var(--color-amber);
+    }
+}
+
+.hero-badge:hover {
+    animation: sparkle 1s ease-in-out infinite, slideDown 0.6s ease-out;
+}
+
+/* Galaga-Style Formation */
+.skills-grid::before {
+    content: '';
+    position: absolute;
+    top: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 20px;
+    height: 20px;
+    background: var(--color-cyan);
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+    opacity: 0.2;
+    animation: galaga 5s ease-in-out infinite;
+}
+
+@keyframes galaga {
+    0%, 100% { transform: translateX(-50%) translateY(0); }
+    25% { transform: translateX(-30%) translateY(-10px); }
+    50% { transform: translateX(-50%) translateY(0); }
+    75% { transform: translateX(-70%) translateY(-10px); }
+}
+
+/* Better Contact Method Alignment */
+.contact-methods {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-5);
+    margin-bottom: var(--space-12);
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.contact-method {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-4);
+    padding: var(--space-5);
+    background: var(--color-bg);
+    border: 2px solid var(--color-amber-dark);
+    color: var(--color-text-secondary);
+    transition: var(--transition-base);
+    font-family: var(--font-mono);
+    font-size: 0.875rem;
+    text-align: center;
+}
+
+/* Breakout Paddle Effect */
+.nav::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 80px;
+    height: 6px;
+    background: var(--color-green);
+    animation: breakoutPaddle 8s linear infinite;
+}
+
+@keyframes breakoutPaddle {
+    0%, 100% { left: 0; }
+    25% { left: calc(25% - 40px); }
+    50% { left: calc(50% - 40px); }
+    75% { left: calc(75% - 40px); }
+}
+
+/* Better responsive layout for contact */
+@media (max-width: 768px) {
+    .contact-methods {
+        grid-template-columns: 1fr;
+        max-width: 100%;
+    }
+}

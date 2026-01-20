@@ -1,0 +1,158 @@
+================================================================================
+🖥️ RETRO TERMINAL PORTFOLIO - DEPLOYMENT INSTRUCTIONS
+================================================================================
+
+✅ STEP 1: GIT REPOSITORY INITIALIZED
+   Your local Git repository is ready!
+
+📋 NEXT STEPS TO DEPLOY:
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+OPTION A: GITHUB PAGES (RECOMMENDED - FREE & PROFESSIONAL)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. CREATE GITHUB REPOSITORY:
+   → Go to: https://github.com/new
+   → Repository name: "portfolio" (or any name)
+   → Make it PUBLIC
+   → DON'T initialize with README
+   → Click "Create repository"
+
+2. CONNECT YOUR LOCAL REPO TO GITHUB:
+
+   Open your terminal/command prompt and run:
+
+   cd "c:\Users\tanve\OneDrive\Documents\claude_code_personal_website"
+
+   git remote add origin https://github.com/YOUR_GITHUB_USERNAME/portfolio.git
+   git branch -M main
+   git push -u origin main
+
+   Replace YOUR_GITHUB_USERNAME with your actual GitHub username!
+
+3. ENABLE GITHUB PAGES:
+   → Go to your repository on GitHub
+   → Click "Settings" tab
+   → Click "Pages" in left sidebar
+   → Under "Source", select "main" branch
+   → Click "Save"
+   → Wait 2-3 minutes
+   → Your site will be live at: https://YOUR_GITHUB_USERNAME.github.io/portfolio/
+
+🎉 DONE! Your site is live!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+OPTION B: NETLIFY (FASTEST - NO GIT REQUIRED)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. DRAG & DROP DEPLOYMENT:
+   → Go to: https://app.netlify.com/drop
+   → Drag the entire "claude_code_personal_website" folder
+   → Drop it in the browser
+   → Get instant deployment!
+   → You'll get a URL like: random-name-123.netlify.app
+
+2. CUSTOMIZE DOMAIN (Optional):
+   → Click "Domain settings"
+   → Change site name or add custom domain
+
+🎉 DONE! Takes 30 seconds!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+OPTION C: VERCEL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. INSTALL VERCEL CLI:
+   npm install -g vercel
+
+2. DEPLOY:
+   cd "c:\Users\tanve\OneDrive\Documents\claude_code_personal_website"
+   vercel
+
+3. FOLLOW PROMPTS:
+   → Login with GitHub/Email
+   → Confirm settings
+   → Get instant deployment!
+
+🎉 DONE!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📝 BEFORE DEPLOYING - UPDATE LINKS:
+
+Open index.html and update these:
+✓ Email: tanveersingh182764@gmail.com (already correct)
+✓ Phone: +91 9082289392 (already correct)
+⚠ LinkedIn URL - Add your actual LinkedIn profile URL
+⚠ GitHub URL - Add your actual GitHub profile URL
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 MY RECOMMENDATION: GitHub Pages
+
+Why?
+✅ Free forever
+✅ Professional URL (yourusername.github.io)
+✅ Easy updates (just git push)
+✅ Version control included
+✅ SSL certificate included
+✅ No credit card needed
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔄 TO UPDATE YOUR SITE LATER:
+
+1. Make changes to your files
+2. Run:
+   git add .
+   git commit -m "Update: description of changes"
+   git push
+
+3. Wait 1-2 minutes for GitHub Pages to rebuild
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📁 YOUR FILES:
+
+✓ index.html - Main website
+✓ styles.css - Retro terminal styling
+✓ script.js - Terminal effects & animations
+✓ README.md - Project documentation
+✓ DEPLOY.md - Full deployment guide
+✓ .gitignore - Git ignore rules
+✓ .git/ - Git repository (initialized)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🆘 NEED HELP?
+
+Issue: "git not recognized"
+Fix: Install Git from https://git-scm.com
+
+Issue: "Permission denied" on GitHub
+Fix: Use personal access token instead of password
+Create one at: https://github.com/settings/tokens
+
+Issue: Site not loading after deploy
+Fix: Wait 2-3 minutes, then hard refresh (Ctrl+Shift+R)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 QUICK START (Copy-Paste Ready):
+
+# After creating GitHub repository, run these:
+
+cd "c:\Users\tanve\OneDrive\Documents\claude_code_personal_website"
+git remote add origin https://github.com/YOUR_USERNAME/portfolio.git
+git branch -M main
+git push -u origin main
+
+# Then enable GitHub Pages in repository settings!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ YOU'RE READY TO DEPLOY!
+
+Choose your method above and go live in 2-5 minutes!
+
+================================================================================
